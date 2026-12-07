@@ -7,6 +7,7 @@ Páginas públicas exigidas pelo App Review da Meta para o app **Kairós CyberSe
 |---|---|
 | Política de Privacidade | https://politicas.anchorin.com.br/ |
 | Exclusão de dados | https://politicas.anchorin.com.br/exclusao.html |
+| Termos de Serviço | https://politicas.anchorin.com.br/termos.html |
 
 Hospedagem: GitHub Pages (branch `main`, raiz), domínio customizado `politicas.anchorin.com.br`
 com CNAME apontando para `anchoragents.github.io` **em modo DNS only** no Cloudflare

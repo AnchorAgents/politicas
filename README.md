@@ -1,13 +1,29 @@
-# Políticas — Kairós CyberSec
+# Políticas — Kairós
 
 Páginas públicas exigidas pelo App Review da Meta para o app **Kairós CyberSec**
-(App ID `941598331649631`).
+(App ID `941598331649631`) e documentos do produto **Orbe**.
+
+## Kairós CyberSec
 
 | Página | URL |
 |---|---|
 | Política de Privacidade | https://politicas.anchorin.com.br/ |
 | Exclusão de dados | https://politicas.anchorin.com.br/exclusao.html |
 | Termos de Serviço | https://politicas.anchorin.com.br/termos.html |
+
+## Orbe
+
+| Página | URL |
+|---|---|
+| Política de Privacidade | https://politicas.anchorin.com.br/orbe/ |
+| Termos de Serviço | https://politicas.anchorin.com.br/orbe/termos.html |
+| DPA (Tratamento de Dados) | https://politicas.anchorin.com.br/orbe/dpa.html |
+| Exclusão de dados | https://politicas.anchorin.com.br/orbe/exclusao.html |
+
+As páginas do Orbe são a versão pública de referência para o cadastro, login e
+rodapé do produto. O DPA integra os Termos e deve ser revisado por advogado
+antes de contratos enterprise ou cobrança em escala; o canal de privacidade
+atual é `leonardorpimentel@gmail.com`.
 
 Hospedagem: GitHub Pages (branch `main`, raiz), domínio customizado `politicas.anchorin.com.br`
 com CNAME apontando para `anchoragents.github.io` **em modo DNS only** no Cloudflare

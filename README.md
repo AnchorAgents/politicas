@@ -22,8 +22,8 @@ Páginas públicas exigidas pelo App Review da Meta para o app **Kairós CyberSe
 
 As páginas do Orbe são a versão pública de referência para o cadastro, login e
 rodapé do produto. O DPA integra os Termos e deve ser revisado por advogado
-antes de contratos enterprise ou cobrança em escala; o canal de privacidade
-atual é `leonardorpimentel@gmail.com`.
+antes de contratos enterprise ou cobrança em escala; o canal de privacidade é
+`privacidade@anchorin.com.br` (fallback `leonardorpimentel@gmail.com`).
 
 Hospedagem: GitHub Pages (branch `main`, raiz), domínio customizado `politicas.anchorin.com.br`
 com CNAME apontando para `anchoragents.github.io` **em modo DNS only** no Cloudflare
